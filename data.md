@@ -43,10 +43,7 @@
         }
 
       ],
-      "or": [
-        {"and":[]},
-        {"and":[]}
-      ]
+      "or": null
     },
     //group By
     "groupBy": [
