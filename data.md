@@ -1,6 +1,8 @@
 ```javascript
 {
   "bodyData": {
+    //사용자 id 또는 Key
+    "_userId": "사용자 ID ",
     //집계 시간 간격 - 초단위로 하자 / int(second)
     "interval": 10,
     //사용자가 보고싶은 값 , 집계하고 싶은 통계 (default: sum)
@@ -10,13 +12,11 @@
 
       {
         "column": "PaymentAmount",
-        "operation": "sum",
-        "as": "PaymentAmountSum"
+        "operation": "sum"
       },
       {
         "column": "ItemNo",
-        "operation": "count",
-        "as": "ItemNoCount"
+        "operation": "count"
       }
 
     ],
@@ -72,7 +72,7 @@
     //bodydata의 사용자 입력값에 value를 추가하여 던져줌
     "Data": [
       {
-        "group": "서울시 강남구",
+        "group": ["서울시 강남구"],
         "stat": [
           {
             "column": "PaymentAmount",
@@ -87,7 +87,7 @@
         ]
       },
       {
-        "group": "서울시 서초구",
+        "group": ["서울시 서초구"],
         "stat": [
           {
             "column": "PaymentAmount",
