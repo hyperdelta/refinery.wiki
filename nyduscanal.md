@@ -7,7 +7,7 @@
  "SmileboxBranchNo" : "",
  "MediumMethodCode" : "200000036",
  "SmallMethodCode" : "300000240",
- "AuthPayPrice" :0
+ "AuthPayPrice" : 19600
 }
 ```
 
