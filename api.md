@@ -7,8 +7,7 @@
 ```json
 {
 	"interval": 10,
-    "_userId": "사용자 ID ",
-
+        "_userId": "사용자 ID ",
 	"select": [
 	{
 		"column": "member_id",
