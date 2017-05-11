@@ -12,11 +12,13 @@
 
       {
         "column": "PaymentAmount",
-        "operation": "sum"
+        "operation": "sum",
+        "as": "PaymentAmountSum"
       },
       {
         "column": "ItemNo",
-        "operation": "count"
+        "operation": "count",
+        "as": "ItemNoCount"
       }
 
     ],
@@ -24,6 +26,10 @@
     //( & ,|| and/or + 계산 not/equal/gte/gt/lte/lt/match)
     //where에는 and 또는 or만 있을 예정
     //and 와 or 두개가 동싱에 있는건 좀 말이 안 됨
+    //Where -> And | Or | T 
+    //  And -> [ Where... ]   // Where List 
+    //   Or -> [ Where... ]   // Where List 
+    //    T -> { "column": "", "operation": "", "value" : "" } 
     "where": {
       "and": [
         {
