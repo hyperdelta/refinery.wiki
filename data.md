@@ -49,7 +49,7 @@
     "groupBy": [
       {
         "column": "ShippingAddress",
-        "pattern": "구"
+        "depth": 2  // "서울 강남구" <- space로 split 했을때 앞에 2개 
       }
     ]
 
