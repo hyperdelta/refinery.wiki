@@ -1,10 +1,18 @@
-#결과 json
+# 결과 json
+```json
+{
+ "ShippingAddress" : "서울 강동구",
+ "DeliveryZipCode" : "134-770",
+ "IsSmilebox" : "false",
+ "SmileboxBranchNo" : "",
+ "MediumMethodCode" : "200000036",
+ "SmallMethodCode" : "300000240",
+ "AuthPayPrice" :0
+}
+```
 
-{"ShippingAddress" : "서울 강동구","DeliveryZipCode" : "134-770","IsSmilebox" : "false","SmileboxBranchNo" : "","MediumMethodCode" : "200000036","SmallMethodCode" : "300000240","AuthPayPrice" :0}
 
-
-
-#데이터 탐구 내용
+# 데이터 탐구 내용
 
 payload -> body 여기에 데이터가 있음
 
