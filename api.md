@@ -18,12 +18,12 @@
 	"where": {
 		"and": [
 		{
-			"column": "payload.body.paymentData.NewSmilePay.TotalMoney",
+			"column": "payload.body.paymentData.TotalMoney",
 			"operation": "gte",
 			"value": "10000"
 		},
 		{
-			"column": "payload.body.paymentData.NewSmilePay.TotalMoney",
+			"column": "payload.body.paymentData.TotalMoney",
 			"operation": "lte",
 			"value": "100000"
 		}
