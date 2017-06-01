@@ -72,7 +72,7 @@
     //interval의 시작시간-종료시간
     "starttime": "2017-04-06 12:56:00",
     "endtime": "2017-04-06 12:56:05",
-    "groupBy": "ShippingAddress", //groupby 없을 경우 null
+    "groupBy": ["ShippingAddress"], //groupby 없을 경우 빈 array 
 
     //interval 내 집계 값
     //bodydata의 사용자 입력값에 value를 추가하여 던져줌
